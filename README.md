@@ -153,7 +153,7 @@ Ringkasan: pada 15 kriteria penerimaan, PRD Only memenuhi **3 dari 15** dan PRD 
 
 ## Link Website
 
-https://GANTI-DENGAN-LINK-WEBSITE  *(isi dengan alamat hasil deployment repo ini)*
+https://fajrii.free.nf/
 
 ## Cara Menjalankan
 
