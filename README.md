@@ -153,7 +153,7 @@ Ringkasan: pada 15 kriteria penerimaan, PRD Only memenuhi **3 dari 15** dan PRD 
 
 ## Link Website
 
-[https://fajrii.free.nf/](https://prdux.is-great.org/)
+(https://prdux.is-great.org/)
 
 ## Cara Menjalankan
 
